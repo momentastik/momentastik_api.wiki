@@ -2,6 +2,7 @@ Welcome to the momentastik_api wiki!
 
 # Basic structure of the database:
 
+//Initial tables
 TypeUser(type)
 User(id,name,email,userConfirmed,password,accountEnable)
 ScoreCommentEvent(idUser,idEvent,score,date,text)

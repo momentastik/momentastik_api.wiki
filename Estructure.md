@@ -2,31 +2,39 @@ Welcome to the momentastik_api wiki!
 
 # Basic structure of the database:
 
+
 //Initial tables
 
 
 TypeUser(type)
-User(id,name,email,userConfirmed,password,accountEnable)
-ScoreCommentEvent(idUser,idEvent,score,date,text)
-ScoreCommentPlace(idUser,idPlace,score,date,text)
-Factura(id,price,maxUsers)
+
+
+User(id,name,email,userConfirmed,password,accountEnable, **typeUser**)
+
+
+ScoreCommentEvent(id,score,date,text, **idUser**, **idEvent**)
+ScoreCommentPlace(id,score,date,text, **idUser**, **idPlace**)
+
+
 FavouritePlace(id,date)
 FavouriteEvent(id,date)
-Event(id,title,subtitle,description,long,lat,scoreGlobal,tlf,email)
-Card(id,title,urlImage,idFather)
+
+
+Event(id,title,subtitle,description,long,lat,scoreGlobal,tlf,email,price,maxUsers)
+Card(id,title,urlImage, idFather)
 Place(id,name,long, lat ,description)
-ImageEvent(urlImage)
-ImagePlace(urlImage)
+ImageEvent(id, urlImage)
+ImagePlace(id, urlImage)
 
 //Tipo Usuario (Admin, Moderador)
-R_TypeUSer_User (type, id)
+R_TypeUSer_User (type, **id**)
 
 //Comentarios
-R_ScoreCommentPlace_User (idComment, idUser)
-R_ScoreCommentPlage_Place (idComment, idPlace)
+R_ScoreCommentPlace_User (**idComment**, idUser)
+R_ScoreCommentPlage_Place (**idComment**, idPlace)
 
-R_ScoreCommentPlace_User (idComment, idUser)
-R_ScoreCommentPlage_Place (idComment, idPlace)
+R_ScoreCommentPlace_User (**idComment**, idUser)
+R_ScoreCommentPlage_Event (**idComment**, idEvent)
 
 //Imagenes de lugar/evento
 R_ImagePlace_Place(idPlace, idImage)

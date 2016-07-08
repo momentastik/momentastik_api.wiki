@@ -1,6 +1,6 @@
 Welcome to the momentastik_api wiki!
 
-Paso a relacional:
+# Basic structure of the database:
 
 TypeUser(type)
 User(id,name,email,userConfirmed,password,accountEnable)

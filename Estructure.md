@@ -30,7 +30,7 @@ FavouriteEvent(id,date, **idUser**, **idEvent**)
 
 
 
-Event(id,title,subtitle,description,long,lat,scoreGlobal,tlf,email,price,maxUsers, **idPlace**, **idUser**)
+Event(id,title,subtitle,description,date,long,lat,scoreGlobal,tlf,email,price,maxUsers, **idPlace**, **idUser**)
 
 
 Card(id,title,urlImage, idFather)

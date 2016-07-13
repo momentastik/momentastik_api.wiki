@@ -1,7 +1,7 @@
 Welcome to the momentastik_api wiki!
 
 # Basic structure of the database:
-![BBDD_Diagram](https://github.com/momentastik/momentastik_api/blob/develop/Documents/Diagrama-De-Clases-Momentastik%20(3).png)
+![BBDD_Diagram](https://github.com/momentastik/momentastik_api/blob/develop/Documents/Diagrama-De-Clases-Momentastik V1.1.png)
 
 ## Initial tables
 

@@ -3,18 +3,26 @@
 
 This returns a Json with all the cards of Momentastik
 
-`/place?card_id&longi&lati&ratio`
+`/places?card_id&longi&lati&ratio`
 
 This returns a Json with all the Places that corresponds to the cards given and the distance (ratio) in meters given.
 
-`place/id_place`
+`places/id_place`
 
 This returns a Json with the info of a place
 
-`place/id/events`
+`places/id/events`
 
 This returns a Json with all the events of a place 
 
-`/event/id`
+`/events/id`
 
 This returns a Json with all the info of a event 
+
+`/events/id/images`
+
+This returns a Json with all the urls of the images  
+
+`/places/id/images`
+
+This returns a Json with all the urls of the images  
